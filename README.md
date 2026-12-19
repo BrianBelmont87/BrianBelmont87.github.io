@@ -34,9 +34,9 @@ You will copy one episode block, then change the title and the video id. Use a p
 
    A player address looks like this:
 
-   `https://www.youtube-nocookie.com/embed/J-URVlMdhOE`
+   `https://www.youtube-nocookie.com/embed/fvrYZ57fK4A`
 
-   `J-URVlMdhOE` is the video id for Ep 08. Replace that id and leave `youtube-nocookie.com/embed/` as it is.
+   `fvrYZ57fK4A` is the video id for Ep 08. Replace that id and leave `youtube-nocookie.com/embed/` as it is.
 
    On YouTube, the id is the short code in the video address: the part after `watch?v=` and before any `&`. If the address looks like `youtu.be/THIS_PART`, then `THIS_PART` is the id.
 
